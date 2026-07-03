@@ -1,0 +1,12 @@
+fileFormatVersion: 2
+guid: 39928cea11d60bf419f7197f28712e9d
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - boruPrefab: {fileID: 501265937887179367, guid: a20268f97912d1f4fbbfae6b0d854f16, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
